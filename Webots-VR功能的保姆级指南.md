@@ -3,5 +3,12 @@
 @github: https://github.com/ShaneL67   
 
 ### 写在前面    
-  本篇教程是由SURF2023项目组task2成员撰写的，旨在帮助之后Webots中VR功能的开发。受限于版本问题（）
+&emsp; &emsp;本篇教程是由SURF2023项目组task2成员撰写的，旨在帮助之后Webots中VR功能的开发。受限于版本问题（开发者认定为[bug](https://github.com/cyberbotics/webots/issues/747)已有四年，但是经过询问后他们并无近期修复的计划），VR只能在2019a及以前版本运行，该篇指南也仅限于在2019a版本。  
+
+![版本问题](https://github.com/ShaneL67/Guide_for_Webots_VR/blob/main/HTCbug.jpg)  
+
+注：这位bug汇报者提供了替代方案并且自己编写运行[脚本](https://github.com/ShaneL67/Guide_for_Webots_VR/tree/main/code%20form%20taffy)，有能力的大佬可以试一试。
+
+## 目录
+- VR的硬件讲解
 
