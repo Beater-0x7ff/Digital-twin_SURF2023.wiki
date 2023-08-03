@@ -10,7 +10,7 @@
 注：这位bug汇报者提供了替代方案并且自己编写运行[脚本](https://github.com/ShaneL67/Guide_for_Webots_VR/tree/main/code%20form%20taffy)，有能力的大佬可以试一试。
 
 ## 目录
- - VR的硬件讲解
+ - [VR的硬件讲解](https://github.com/ShaneL67/Guide_for_Webots_VR/wiki/VR%E7%9A%84%E7%A1%AC%E4%BB%B6%E8%AE%B2%E8%A7%A3)
  - VR环境配置
  - VR运行
 
