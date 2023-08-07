@@ -3,7 +3,7 @@ VR运行不可绕过SteamVR插件和Vive console
 
 需要下载Steam并登录，下载这两个插件（免费）
 
-<img src="https://github.com/ShaneL67/Guide_for_Webots/blob/main/vr_hardware/%E6%8D%95%E8%8E%B7.PNG" width="600" />
+<img src="https://github.com/ShaneL67/Guide_for_Webots/blob/main/task2/vr_hardware/%E6%8D%95%E8%8E%B7.PNG" width="600" />
 
 1. steamVR中左上角展开菜单     
 2. 房间设置（roomset）， 每次在Webots前开启VR功能时至少需要进行一次        
