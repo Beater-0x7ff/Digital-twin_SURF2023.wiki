@@ -15,4 +15,4 @@
  - [VR运行](https://github.com/ShaneL67/Guide_for_Webots/wiki/VR%E5%9C%A8Webots%E4%B8%AD%E7%9A%84%E8%BF%90%E8%A1%8C)
 
 ## 后记
-&emsp; &emsp;[ppt](https://github.com/ShaneL67/task2/Guide_for_Webots/blob/main/%E6%A8%AA%E5%90%91%E5%AF%B9%E6%AF%94.pptx)还简单的调查了其它全栈模拟器的VR功能可行性，这些软件均开源且在github上有成熟的代码库和文档。
+&emsp; &emsp;[ppt](https://github.com/ShaneL67/Guide_for_Webots/blob/main/task2/%E6%A8%AA%E5%90%91%E5%AF%B9%E6%AF%94.pptx)还简单的调查了其它全栈模拟器的VR功能可行性，这些软件均开源且在github上有成熟的代码库和文档。
