@@ -1,4 +1,4 @@
-<img src="https://github.com/ShaneL67/Guide_for_Webots/blob/main/vr_hardware/director.jpg" width="600">
+<img src="https://github.com/ShaneL67/Guide_for_Webots/blob/main/task2/vr_hardware/director.jpg" width="600">
 
 **注意**：笔记本在点击"enable"时会出现明显的卡顿然后闪退。   
 其它丰富多样的左右眼视角显示的切换，镜头跟随的一些小功能还请自己尝试。
