@@ -1,6 +1,6 @@
 ##  基本组件  
    ### VR
-  <img src="https://github.com/ShaneL67/Guide_for_Webots_VR/blob/main/vr_hardware/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20230803151315.jpg" width="200" />
+  <img src="https://github.com/ShaneL67/Guide_for_Webots_VR/blob/main/task2/vr_hardware/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20230803151315.jpg" width="200" />
   <img src="https://github.com/ShaneL67/Guide_for_Webots_VR/blob/main/vr_hardware/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20230803151325.jpg" width="200" />
   <img src="https://github.com/ShaneL67/Guide_for_Webots_VR/blob/main/vr_hardware/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20230803151328.jpg" width="200" />   
    
